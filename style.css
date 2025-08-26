@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap');
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #1a1a1a;
+            color: white;
+            padding: 0;
+            margin: 0;
+            line-height: 1.6;
+            direction: rtl;
+        }
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .section {
+            background: linear-gradient(135deg, #4A0E4E 0%, #3A0C3E 100%);
+            border-radius: 12px;
+            box-shadow: 0 0 30px rgba(0,0,0,0.5);
+            margin-bottom: 2rem;
+            padding: 3rem;
+        }
+        .title { font-family: 'Cairo', sans-serif; font-weight: 800; line-height: 1.2; }
+        .subtitle { font-family: 'Cairo', sans-serif; font-weight: 400; }
+        .pattern-circle { position: absolute; border-radius: 50%; opacity: 0.1; background: white; }
+        .arrow { position: absolute; width: 100px; height: 20px; background: #FF6B35; transform-origin: right center; }
+        .arrow:after { content: ''; position: absolute; left: -20px; top: -10px; width: 0; height: 0; border-top: 20px solid transparent; border-bottom: 20px solid transparent; border-right: 20px solid #FF6B35; border-left: none; }
+        .icon-box { width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border-radius: 50%; }
+        #reactance-diagram, #sales-chart, #ab-testing-process, #balance-visualization { width: 100%; }
+        .traditional-side { background-color: rgba(74, 14, 78, 0.7); border-left: 4px solid #FF6B35; border-right:none; }
+        .reverse-side { background-color: rgba(255, 107, 53, 0.2); border-left: 4px solid #A7E8BD; border-right:none; }
+        .vs-circle { width: 60px; height: 60px; border-radius: 50%; background-color: #FFCF00; color: #4A0E4E; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 24px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); }
+        .feature-row { border-top: 1px solid rgba(255, 255, 255, 0.1); }
+        .feature-row:first-child { border-top: none; }
+        .strategy-card { background: rgba(255, 255, 255, 0.1); border-left: 4px solid #FF6B35; border-right:none; transition: all 0.3s ease; }
+        .strategy-card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3); }
+        .quote { font-style: italic; border-left: 3px solid #FFCF00; border-right:none; }
+        .card { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(5px); border-radius: 8px; border-left: 4px solid #FF6B35; border-right:none; transition: all 0.3s ease; }
+        .card:hover { transform: scale(1.02); }
+        .example-box { background: rgba(74, 14, 78, 0.7); border-radius: 6px; }
+        .icon-circle { width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background-color: rgba(255, 107, 53, 0.8); }
+        .highlight { color: #FF6B35; font-weight: bold; }
+        .case-study-card { background: rgba(255, 255, 255, 0.1); border-radius: 8px; backdrop-filter: blur(5px); transition: all 0.3s ease; }
+        .case-study-card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3); }
+        .highlight-text { color: #FF6B35; font-weight: bold; }
+        .kpi-card { background-color: rgba(255, 255, 255, 0.1); border-radius: 8px; transition: all 0.3s ease; }
+        .kpi-card:hover { background-color: rgba(255, 255, 255, 0.2); transform: translateY(-3px); }
+        .risk-card { background-color: rgba(255, 107, 53, 0.2); border-left: 4px solid #FF6B35; border-right:none; transition: all 0.3s ease; }
+        .risk-card:hover { transform: scale(1.02); }
+        .guideline-card { background-color: rgba(167, 232, 189, 0.2); border-left: 4px solid #A7E8BD; border-right:none; transition: all 0.3s ease; }
+        .guideline-card:hover { transform: scale(1.02); }
+        .practice-card { background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(5px); border-left: 4px solid #FF6B35; border-right:none; transition: all 0.3s ease; }
+        .practice-card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        .icon-container { width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(255, 107, 53, 0.2); }
+        .takeaway-card { background: rgba(255, 255, 255, 0.1); border-left: 4px solid #A7E8BD; border-right:none; transition: all 0.3s ease; }
+        .takeaway-card:hover { transform: scale(1.02); }
+        .next-step-card { background: rgba(255, 255, 255, 0.1); border-left: 4px solid #FF6B35; border-right:none; transition: all 0.3s ease; }
+        .next-step-card:hover { transform: scale(1.02); }
+        .loader {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #FF6B35;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
